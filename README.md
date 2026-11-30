@@ -64,5 +64,123 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Deskbird is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://equityzen.com/company/deskbird
+Deskbird provides an all‑in‑one workplace management platform that streamlines desk booking, space planning, workforce scheduling, and workplace automation. Founded in 2020, the company helps organisations master hybrid work, optimise office utilisation, and ensure compliance and security across their facilities. Its mission is to shape the future of work by enabling companies to create environments where people and performance thrive together.
+
+**Areas:** Workplace · Booking · Space Planning · Hybrid Work · Automation
+
+## Deskbird on APIs.io
+
+Everything profiled for Deskbird is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/deskbird/](https://apis.io/providers/deskbird/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Deskbird API](https://apis.io/apis/deskbird/deskbird-api-2/) — Deskbird provides a workplace management platform; API documentation is available at the developer portal.
+- [Deskbird API](https://apis.io/apis/deskbird/deskbird-api/) — Deskbird API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-30); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [GetResponse](https://apis.io/schemas/deskbird/deskbird-get-response/)
+- [PostMcpResponse](https://apis.io/schemas/deskbird/deskbird-post-mcp-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Deskbird Context](https://apis.io/jsonld/deskbird/deskbird-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Deskbird API Rules](https://apis.io/rules/deskbird/deskbird-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Deskbird Authentication](https://apis.io/security/deskbird/deskbird-authentication/)
+- [Deskbird Domain Security](https://apis.io/security/deskbird/deskbird-domain-security/)
+- [Deskbird Trust Center](https://apis.io/security/deskbird/deskbird-trust-center/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Deskbird Plans Pricing](https://apis.io/plans/deskbird/deskbird-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.deskbird.com)
+- [Documentation](https://developer.deskbird.com/)
+- [Pricing](https://www.deskbird.com/pricing)
+- [Support](https://help.deskbird.com/hc/en-us)
+- [Blog](https://www.deskbird.com/blog)
+- [Security](https://www.deskbird.com/security)
+- [Compliance](https://trust.deskbird.com/)
+- [Terms of service](https://www.deskbird.com/terms-of-service)
+- [Privacy policy](https://www.deskbird.com/privacy-policy)
+- [GitHub](https://github.com/deskbird)
+
+## API Evangelist rating
+
+**Kin Score 51.0** — developing · rubric 0.27.0 · scored 2026-11-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 58.9 |
+| Contract quality | 49.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 15.8 |
+| Developer ergonomics | 28.6 |
+| Access clarity | 66.3 |
+
+**Agent readiness 34.4** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 29.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/deskbird/](https://apis.io/providers/deskbird/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Deskbird: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/deskbird/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
